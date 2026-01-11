@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "sxd_random_blocks:block/high_random_block"
+  }
+}

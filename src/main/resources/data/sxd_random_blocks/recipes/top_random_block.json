@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C I",
+    " D ",
+    "G  "
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:dirt"
+    },
+    "C": {
+      "item": "minecraft:cobblestone"
+    },
+    "I": {
+      "item": "minecraft:raw_iron"
+    },
+    "G": {
+      "item": "minecraft:raw_gold"
+    }
+  },
+  "result": {
+    "item": "sxd_random_blocks:top_random_block",
+    "count": 1
+  }
+}

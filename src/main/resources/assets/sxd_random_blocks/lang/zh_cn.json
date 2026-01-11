@@ -1,0 +1,9 @@
+{
+  "block.sxd_random_blocks.low_random_block": "低级随机方块",
+  "block.sxd_random_blocks.medium_random_block": "中级随机方块",
+  "block.sxd_random_blocks.high_random_block": "高级随机方块",
+  "block.sxd_random_blocks.top_random_block": "顶级随机方块",
+  "block.sxd_random_blocks.ultimate_random_block": "终极随机方块",
+
+  "itemGroup.sxd_random_blocks.random_blocks": "随机方块"
+}

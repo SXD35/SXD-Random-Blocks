@@ -1,0 +1,9 @@
+{
+  "block.sxd_random_blocks.low_random_block": "Low Random Block",
+  "block.sxd_random_blocks.medium_random_block": "Medium Random Block",
+  "block.sxd_random_blocks.high_random_block": "High Random Block",
+  "block.sxd_random_blocks.top_random_block": "Top Random Block",
+  "block.sxd_random_blocks.ultimate_random_block": "Ultimate Random Block",
+
+  "itemGroup.sxd_random_blocks.random_blocks": "Random Block"
+}

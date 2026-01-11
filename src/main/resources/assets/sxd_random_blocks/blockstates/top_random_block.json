@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "sxd_random_blocks:block/top_random_block" }
+  }
+}
